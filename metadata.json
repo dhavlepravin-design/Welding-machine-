@@ -1,0 +1,6 @@
+{
+  "name": "GantryWeld 2X — 2-Axis CO2 Welding Gantry Designer",
+  "description": "Interactive 3D CAD assembly, orthographic blueprints, stepper kinematics calculator, Panasonic 400A wiring schematic, and build checklist for an 8 ft x 2.5 ft 2-axis French door CO2 welding gantry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
